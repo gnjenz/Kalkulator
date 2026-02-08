@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+<div id="glavni_div">
+
+    
+<p class="potpis">Calculator by Gnjenz</p>
+
+<div id="iznad_rezultata">
+
+
+</div>
+
+<div id="rezultat_div" style="text-align: right;">
+
+
+
+
+0
+</div>
+
+<table>
+
+
+
+
+
+<tr class="prvi_red">
+    <td class="orange"> </td>  <!-- bio procenat ovde % -->
+    <td onclick="functionSquare()" class="orange">x <sup>2</sup></td>
+    <td onclick="functionCE()" class="orange">AC</td>
+    <td onclick="DeleteItem()" class="orange"><img src="delete img.webp" alt="Obrisi" style="height: 20px;"></td>
+</tr>
+
+<tr>
+    <td class="orange" onclick="otvorenaZagrada()">&lpar;</td>    <!-- otvorena zagrada -->
+    <td class="orange" onclick="zatvorenaZagrada()">&rpar;</td>                               <!-- zatvorena zagrada -->
+    <td class="orange" onclick="koren()">&radic;</td>             <!-- koren -->
+    <td onclick="regexCheckOperator('/')" class="orange">/</td>
+</tr>
+
+<tr>
+    <td onclick="functionNum('7')">7</td>
+    <td onclick="functionNum('8')">8</td>
+    <td onclick="functionNum('9')">9</td>
+    <td onclick="regexCheckOperator('*')" class="orange">x</td>
+</tr>
+
+<tr>
+    <td onclick="functionNum('4')">4</td>
+    <td onclick="functionNum('5')">5</td>
+    <td onclick="functionNum('6')">6</td>
+    <td onclick="regexCheckOperator('-')" class="orange">-</td>
+</tr>
+
+<tr>
+    <td onclick="functionNum('1')">1</td>
+    <td onclick="functionNum('2')">2</td>
+    <td onclick="functionNum('3')">3</td>
+    <td onclick="regexCheckOperator('+')" class="orange">+</td>
+</tr>
+
+<tr>
+    <td onclick="PlusMinus()" class="orange">+/-</td>
+    <td onclick="functionNum('0')">0</td>
+    <td onclick="regexCheckOperator('.')" class="orange">.</td>
+    <td id="jednako_dugme" onclick="functionEqual()">=</td>
+</tr>
+
+
+
+</table>
+
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
